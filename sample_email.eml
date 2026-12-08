@@ -1,0 +1,15 @@
+From: "Microsoft Account Security" <security-alert@micr0soft-support-verify.com>
+Return-Path: <bounce-9921@evil-phish-server.net>
+To: victim@company.com
+Subject: URGENT: Unusual sign-in activity detected!
+Authentication-Results: spf=fail (sender IP is 185.220.101.45); dkim=none; dmarc=fail
+Received: from mail.evil-phish-server.net () by https://company.com
+
+Hello User,
+
+We detected an unauthorized login attempt from Moscow, Russia.
+Your account will be suspended in 2 hours unless you verify your identity immediately.
+
+Click here to secure your account:
+http://micr0soft-support-verify.com you,
+Microsoft Security Team
